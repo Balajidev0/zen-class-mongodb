@@ -1,0 +1,12 @@
+[
+  {
+    "_id": 1,
+    "user_id": 1,
+    "problems_solved": 50
+  },
+  {
+    "_id": 2,
+    "user_id": 2,
+    "problems_solved": 30
+  }
+]

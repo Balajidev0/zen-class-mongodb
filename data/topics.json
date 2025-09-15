@@ -1,0 +1,12 @@
+[
+  {
+    "_id": 1,
+    "topic_name": "MongoDB Basics",
+    "date": "2020-10-10"
+  },
+  {
+    "_id": 2,
+    "topic_name": "Aggregation",
+    "date": "2020-10-18"
+  }
+]
